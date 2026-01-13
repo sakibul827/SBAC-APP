@@ -1,0 +1,5 @@
+{
+  "name": "SBAC APP",
+  "description": "A high-fidelity mobile financial services (MFS) banking application simulation with SBAC branding, featuring money transfers, balance management, and secure PIN-based authentication.",
+  "requestFramePermissions": []
+}
